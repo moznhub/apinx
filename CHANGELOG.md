@@ -2,6 +2,28 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.18 (2026-12-06)
+
+- **The request inspector shows what the gateway sent to your backend.** Under the request
+  the client sent, **Sent to the backend as** gives the method and the address the gateway
+  called. **What changed on the way to the backend** lists the method, the path, the query and
+  the body where a policy changed them (`GET → POST`, `/search → /api/getdata`, "7 removed",
+  "none → 152 B, built by a policy"); a request forwarded as it came says so. See
+  [Observability](https://apinx.io/docs/guides/observability/).
+- **Why a request failed, in a sentence.** At the top of the inspector: no target to call, a
+  backend that could not be reached or did not answer in time, a backend that answered an
+  error itself, or the policy that refused the request and what it found wrong.
+- When a policy built the body or put another in its place, the **Request** tab shows the
+  body as sent to the backend beside the one the client sent.
+- A call refused for a missing scope (`403 APX-PL-0003`) says which scope in its trace.
+- A Transform step in a trace names the body change and the method change together.
+- The inspector no longer says "no body": a request without one has no empty Body section,
+  and a body that was not captured says "Not kept".
+- People with the Viewer role no longer receive the bodies of a SOAP backend exchange in a
+  trace, like every other body.
+
+The backend's side of a request is recorded only while tracing is on.
+
 ## 1.3.17 (2026-12-05)
 
 - **A GET your backend serves on POST.** Callers send a plain `GET` with query parameters;
