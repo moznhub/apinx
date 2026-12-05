@@ -2,6 +2,26 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.17 (2026-12-05)
+
+- **A GET your backend serves on POST.** Callers send a plain `GET` with query parameters;
+  the Transform policy forwards it as a `POST` (or `PUT`, `PATCH`) and builds the JSON body
+  from the query with a short program. The body is built from the request as the caller sent
+  it, so the same policy can then take those parameters off the backend's URL. See
+  [Transforming requests and responses](https://apinx.io/docs/guides/transformations/).
+- **Backends that take a username and password.** Backend authentication has a new
+  **Request: basic**: the gateway sends a service account as HTTP Basic on every request, with
+  no token endpoint. The password is stored encrypted and is absent from exports, the audit
+  and traces. See
+  [Authenticating to a backend](https://apinx.io/docs/guides/backend-authentication/).
+- **Preview against a sample** shows the method the backend receives, and starts a transform
+  that builds a body from a `GET` with a query.
+- A new sample in the manual puts the two together: two partner applications with Apinx
+  access tokens, a rate limit for each, a `GET` turned into a `POST` with Basic credentials,
+  and a 30-second timeout. See
+  [YAML samples](https://apinx.io/docs/guides/yaml-samples/).
+- Backend authentication no longer refuses **Allow HTTP** beside an `https://` token address.
+
 ## 1.3.15 (2026-11-27)
 
 - **Apinx Cloud: each plan sets the largest request.** One call may send up to 1 MB on the
