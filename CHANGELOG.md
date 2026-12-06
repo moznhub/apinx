@@ -2,6 +2,27 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.21 (2026-12-06)
+
+- **The emailed code is asked in two places, and nowhere else.** In Apinx Cloud the console
+  now asks for a code sent to your email:
+    - on **every deploy**, on every plan. A roll back of the whole gateway is a deploy and asks
+      like one. Until now only the Free plan was asked;
+    - on the **Admin** actions that already asked (people, the sessions setting, the trace
+      export, rotating the signing key, exporting the configuration), and on deleting an
+      environment or the organization.
+- The code is **no longer asked** on the screens you work in all day: an application's keys,
+  secrets, allowed addresses and test tokens, and tracing with request bodies.
+- Signing in from a new network still asks for a code, as before. See
+  [Console sessions in Apinx Cloud](https://apinx.io/docs/guides/console-sessions/).
+- The tutorial added in 1.3.19 has a clearer title and introduction:
+  [Publish a POST-only backend as a GET API for partners](https://apinx.io/docs/tutorials/search-over-post-backend/).
+  It opens with what you start with, what you need and what you build, and shows the
+  partner's call beside the call the gateway makes to the backend. Its address is unchanged.
+
+Enterprise organizations: your next deploy asks for a code. On-premises installations are
+not asked for codes.
+
 ## 1.3.19 (2026-12-06)
 
 - **Query names in any case.** The Transform policy has a new **Query → Ignore case**
