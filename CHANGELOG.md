@@ -2,6 +2,24 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.22 (2026-12-06)
+
+- **The tutorial is now a real-world API transformation scenario.**
+  [A real-world API transformation scenario](https://apinx.io/docs/tutorials/search-over-post-backend/)
+  shows how to expose a legacy `POST` API as a modern `GET` API without changing the backend.
+  It opens with the problem and the value before any configuration:
+    - **what the consumer sees**: a `GET` with query parameters and an Apinx-issued Bearer
+      token;
+    - **what happens behind the scenes**: Apinx authenticates the consumer, turns the `GET`
+      into the `POST` the backend expects, builds the JSON body from the query, adds the
+      backend's HTTP Basic credentials and forwards the request;
+    - **the result**: one backend, two interfaces, compared side by side.
+
+  The six configuration steps, the failure table and the full definition follow as before.
+  The page's address is unchanged.
+
+This version changes the manual only.
+
 ## 1.3.21 (2026-12-06)
 
 - **The emailed code is asked in two places, and nowhere else.** In Apinx Cloud the console
