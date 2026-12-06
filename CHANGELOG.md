@@ -2,6 +2,31 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.19 (2026-12-06)
+
+- **Query names in any case.** The Transform policy has a new **Query → Ignore case**
+  (`query.ignore_case`). Query parameter names are case-sensitive, so a caller's `familyname`
+  was not the `familyName` your policy reads, and the search ran with an empty filter. With
+  the setting on, a parameter sent in another case is first renamed to the spelling your
+  policy uses: in `remove`, `set` and `add`, in `${query.<name>}`, and where a body program
+  reads `.query.<name>`. Programs stay as they are, `remove` takes every spelling off the
+  backend's URL, and a parameter that stays reaches the backend in your spelling. It is off
+  by default, so existing APIs keep exact matching. See
+  [Query names in any case](https://apinx.io/docs/guides/transformations/#query-names-in-any-case).
+- Two names in one policy that differ only in case, and the setting on a transform that names
+  no query parameter, are refused when the definition is saved, with what to change.
+- **New tutorial: a search API in front of a POST backend.** One integration from the
+  backend's specification to the first call: an upstream given as an address and a port, two
+  partner applications with their own client credentials, access tokens, limits per partner,
+  a `GET` forwarded as a `POST` with a built JSON body, the backend's own account kept in the
+  gateway, a 30-second timeout, and a table of every failure with its code. See
+  [A search API in front of a POST backend](https://apinx.io/docs/tutorials/search-over-post-backend/).
+- The manual now says what happens to quotes, backslashes and markup a caller puts in a
+  parameter that goes into a built body: they stay inside their JSON string, and a caller
+  cannot add or change a field.
+
+No setting changes on upgrade.
+
 ## 1.3.18 (2026-12-06)
 
 - **The request inspector shows what the gateway sent to your backend.** Under the request
