@@ -18,6 +18,7 @@
 <p align="center">
   <a href="https://apinx.io">Website</a> ·
   <a href="https://apinx.io/docs/">Documentation</a> ·
+  <a href="https://apinx.io/docs/getting-started/videos/">Videos</a> ·
   <a href="https://github.com/moznhub/apinx/discussions">Community</a> ·
   <a href="mailto:sales@moznhub.com">Talk to sales</a>
 </p>
@@ -103,9 +104,10 @@ Apinx stands on years of good ideas from the API management field.
 
 Prefer to watch? [The walkthrough](https://apinx.io/#watch) builds a backend, two operations,
 an API key, a rate limit and a transformation, then shows the same API as YAML and its
-traffic. More videos, on transformations, policies, products and the manual itself, are on
-the [Videos](https://apinx.io/docs/getting-started/videos/) page. The guided setup builds the
-same API in five steps:
+traffic: 9 minutes, narrated, with subtitles.
+**[All the videos](https://apinx.io/docs/getting-started/videos/)**, on transformations,
+policies, products and the manual itself, are on the manual's Videos page. The guided setup
+builds the same API in five steps:
 
 1. **Backend:** name the API and point it at your service.
 2. **Protection:** keep **API key**. An application and its first key are created for you.
