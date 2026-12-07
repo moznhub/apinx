@@ -2,6 +2,24 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.23 (2026-12-07)
+
+- **Eight videos in the manual.** The [Videos](https://apinx.io/docs/getting-started/videos/)
+  page has two new walkthroughs, each also at the top of the tutorial it follows:
+    - [A real-world API transformation scenario](https://apinx.io/docs/tutorials/search-over-post-backend/)
+      (14 minutes): a legacy `POST` backend offered to partners as a `GET` with their own
+      access tokens;
+    - [A mobile backend, end to end](https://apinx.io/docs/tutorials/mobile-backend/)
+      (15 minutes): a three-step login and an employee directory made ready for a mobile app,
+      ending with the Postman collection for the client team.
+- **Apinx Academy on the manual's home page.** A card under the introduction opens the video
+  library and says how many videos there are and how long they run.
+- **Videos in the website's header and footer**, beside the manual.
+- **A new first walkthrough.** "Your first API on Apinx Cloud" is now a shorter edit with
+  larger subtitles, wherever it plays.
+
+This version changes the manual and the website only.
+
 ## 1.3.22 (2026-12-06)
 
 - **The tutorial is now a real-world API transformation scenario.**
