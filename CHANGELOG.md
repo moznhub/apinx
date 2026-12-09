@@ -2,6 +2,17 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.24 (2026-12-09)
+
+- **See who is calling.** **Traffic** and the **Recent requests** list on every dashboard
+  (Analytics, each API, application and product) have a **Caller IP** column beside
+  **Caller**. In Apinx Cloud it is the caller's own address, not the platform's; on premises
+  it is the address the connection came from. The request inspector's **Caller** line shows
+  the same address.
+- **The access log keeps it too.** In Apinx Cloud each access log line also records the
+  caller's own address (`caller_ip`), beside the connection's (`client_ip`). On premises the
+  lines are unchanged.
+
 ## 1.3.23 (2026-12-07)
 
 - **Eight videos in the manual.** The [Videos](https://apinx.io/docs/getting-started/videos/)
