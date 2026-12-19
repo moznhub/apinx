@@ -2,6 +2,43 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.25 (2026-12-19)
+
+- **Every API's pass-through paths in one list.** **Traffic → Pass-through paths** shows every
+  method and path that reached a backend through a pass-through (catch-all) operation, across
+  all your APIs, with calls, errors and when each was first and last seen. A path first seen
+  in the last 7 days is marked **New**, and the Overview says when there are new ones: often
+  an endpoint a backend team added without telling you. **Add an operation** opens that API's
+  operation editor with the path filled in; **Ignore** sets aside a path that needs no
+  operation of its own, such as a health check; **CSV** downloads the list.
+- **The quick start asks how you want to start.** Pass everything through, as before, or add
+  your APIs now: type the first operations, or import an OpenAPI, Postman or WSDL file right
+  in the wizard.
+- **Faster everywhere.**
+    - Threat protection with its bundled patterns costs a fraction of what it did on ordinary
+      requests.
+    - Analytics pages read long periods in a fraction of the time and memory.
+    - The console asks the server less: the draft badge, the Traffic list and the dashboards
+      in background tabs.
+    - Product APIs with plans spend less on each accepted call.
+    - Access log lines are written several times faster.
+- **Security.**
+    - Emailed sign-in, confirmation and deploy codes allow their few tries across every
+      instance, however many guesses arrive at once; asking for a new code ends the old one.
+    - A locked account refuses every password until the lock ends.
+    - Request validation checks every spelling of a parameter name and every value of a
+      repeated parameter.
+    - In Apinx Cloud, sign-in and account pages accept JSON requests only, policies see the
+      caller's own address, and each organization's cookies stay with it.
+    - Traces keep a bounded part of very large requests.
+- **Analytics.** A period's p50 and p99 are now worked out over the whole period, not averaged
+  from its buckets.
+- **Access log.** In Apinx Cloud each line names the organization (`org`).
+- **Server settings.** The systemd unit, the container image and the Kubernetes example set
+  `GOGC=200` (more requests a second for a little more memory); set `GOMEMLIMIT` for your
+  server as [Deploying on Linux](https://apinx.io/docs/operations/deploy-linux/#4-the-systemd-unit)
+  describes. In Apinx Cloud you may be asked to sign in once more after the update.
+
 ## 1.3.24 (2026-12-09)
 
 - **See who is calling.** **Traffic** and the **Recent requests** list on every dashboard
