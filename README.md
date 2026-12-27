@@ -99,15 +99,15 @@ Apinx stands on years of good ideas from the API management field.
 ## Your first API in five minutes
 
 <p align="center">
-  <a href="https://apinx.io/#watch"><img src="assets/video/first-api.jpg" width="720" alt="Watch the walkthrough: your first API on Apinx Cloud, step by step, 9 minutes, narrated, with subtitles"></a>
+  <a href="https://apinx.io/#watch"><img src="assets/video/first-api.jpg" width="720" alt="Watch the walkthrough: build your first API from scratch on Apinx Cloud, 10 minutes, narrated, with subtitles"></a>
 </p>
 
-Prefer to watch? [The walkthrough](https://apinx.io/#watch) builds a backend, two operations,
-an API key, a rate limit and a transformation, then shows the same API as YAML and its
-traffic: 9 minutes, narrated, with subtitles.
+Prefer to watch? [The walkthrough](https://apinx.io/#watch) starts at sign-up and builds an API
+by hand: a backend, one operation, an API key and a rate limit. Then it deploys the API and
+shows which calls get through: 10 minutes, narrated, with subtitles.
 **[All the videos](https://apinx.io/docs/getting-started/videos/)**, on transformations,
 policies, products and the manual itself, are on the manual's Videos page. The guided setup
-builds the same API in five steps:
+builds a similar API in five steps:
 
 1. **Backend:** name the API and point it at your service.
 2. **Protection:** keep **API key**. An application and its first key are created for you.
