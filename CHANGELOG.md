@@ -2,6 +2,32 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.27 (2026-12-27)
+
+- **The beginner's walkthrough in the console.** In Apinx Cloud, the video card on the Overview
+  plays the new [Build your first API from scratch](https://apinx.io/#watch).
+- **Nine videos in the manual.** The same walkthrough opens the
+  [Videos](https://apinx.io/docs/getting-started/videos/) page.
+
+## 1.3.26 (2026-12-27)
+
+- **A new walkthrough for beginners.** [Build your first API from scratch](https://apinx.io/#watch)
+  on the website: 10 minutes, narrated, with subtitles, and eight chapters to jump to. It goes
+  from signing up to a live API, built by hand, with an API key and a rate limit, and shows the
+  calls that are accepted and refused.
+- **Unsaved changes are protected.** Leaving a page with edits to an API, its policies or its
+  code asks first, so a click elsewhere no longer loses them.
+- **See what is live.** The API list and each API's page say whether it is live and at which
+  revision, has changes pending, or is only a draft.
+- **Know what you deploy.** The quick start lists everything that will go live, and asks you to
+  confirm changes outside the API you just made. If someone changes the draft while you are
+  reviewing it, you see the new preview before anything is deployed. Deployments also names
+  changes to shared settings, such as global defaults.
+- **Better on a phone.** The console has a proper menu on small screens, and its pages fit
+  narrow ones.
+- **Copy buttons that work everywhere**, including a console opened over plain HTTP, and that
+  say so when the browser blocks copying. Example commands use your gateway's own address.
+
 ## 1.3.25 (2026-12-19)
 
 - **Every API's pass-through paths in one list.** **Traffic → Pass-through paths** shows every
