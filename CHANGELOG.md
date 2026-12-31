@@ -2,6 +2,31 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.28 (2026-12-31)
+
+- **Security: caller addresses behind a proxy.** Some proxies write the caller's address with a
+  port (`203.0.113.7:51234`) in `X-Forwarded-For`. Such an entry was skipped, so an address the
+  caller had typed into the header could be believed, and pass an **IP filter** allow list that
+  trusts the header. Addresses with a port are now read, and an entry that names no address ends
+  what is believed. On premises, update if you use **Trust X-Forwarded-For** behind such a proxy.
+- **Security: the CORS policy decides alone.** On an API with a **CORS** policy, the backend's
+  own `Access-Control-*` headers are now dropped. Before, a backend that trusts every site could
+  let one your policy does not list read the answer. If you relied on a header the backend sent,
+  set it in the policy.
+- **Request rules without a schema.** **Request validation** has plain rules for query parameters
+  and headers: refuse a name, require it, require at least one of several, limit its length, or
+  accept only the parameters you list. See
+  [Request validation](https://apinx.io/docs/guides/request-validation/).
+- **Unreadable query strings are refused.** When the policy checks the query, a query
+  string that cannot be read, such as one with a bare `;`, now gets a `400`.
+- **Rate limits tell the true wait.** `Retry-After` on a refused call is now when the next call
+  is accepted, for rate limits and product plans. With several limits on a request, the
+  `RateLimit-*` headers all describe the same one.
+- **Traffic.** **Clear** empties the list on your screen and deletes nothing, and
+  **Path contains** also searches the query string.
+- **Typing lists in the console.** Commas in list fields, and spaces in the sign-in **Scopes**
+  field, stay as you type them; `openid email` was saved as one scope.
+
 ## 1.3.27 (2026-12-27)
 
 - **The beginner's walkthrough in the console.** In Apinx Cloud, the video card on the Overview
