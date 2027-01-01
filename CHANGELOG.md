@@ -2,6 +2,42 @@
 
 What changed in each Apinx version. Apinx Cloud always runs the latest one.
 
+## 1.3.30 (2027-01-01)
+
+Includes everything prepared as 1.3.29.
+
+- **Security: keys and tokens stay hidden in traces.** Two kinds of credential could be read in a
+  request's trace in **Traffic**: an API key sent in a header with a name of your own, when the
+  request was refused before its key was checked, and an **Apinx access token** sent in a query
+  parameter with a name of your own. Both are now hidden, like every other credential.
+- **Validation says what is wrong.** When **Request validation** refuses a request, the `400` now
+  tells the caller which part of it is wrong and why, with up to five reasons, such as
+  `got string, want integer`. This also works for schemas imported from an OpenAPI document. See
+  [Request validation](https://apinx.io/docs/guides/request-validation/).
+- **See who was refused, and why.** Traffic and Analytics now name the application behind a request
+  that was refused before its key was checked, or whose key or token was good but not allowed.
+  The trace also says which rule refused it: the **Threat protection** pattern and where it
+  matched, or the header that was missing.
+- **Deny is not a backend error.** What a **Deny** policy answers, such as a `503` during
+  maintenance, is now counted as refused by the gateway, not as a backend failure.
+- **Required headers.** Lists of allowed values typed in the console now work: before, a list
+  matched nothing, and an empty one refused every caller. The `400` names the header and the
+  values it accepts.
+- **SOAP backends behind a `GET`.** The envelope is now always sent with `POST`, so an operation
+  that only reads can be published as `GET /orders/{id}`. See
+  [SOAP backends](https://apinx.io/docs/guides/soap-backends/).
+- **Service callout secrets** are hidden while you type them, and the console no longer shows
+  their encrypted text.
+- **Transform** has form fields for the rules that change the status of a response, each with its
+  condition and status.
+- **Normalize errors** shows the backend's body when you ask to keep it, without verbose errors.
+- **The response flow in the console** is drawn in the order the gateway runs it, and an
+  application's list of sessions stays up to date while the page is open.
+- **Changing a listener under load** no longer drops a request that has just arrived.
+- **Training videos.** The [playlists on YouTube](https://www.youtube.com/@apinxio/playlists) have a
+  beginner's course and a series that explains one policy at a time. The website, the console and
+  the manual link to them.
+
 ## 1.3.28 (2026-12-31)
 
 - **Security: caller addresses behind a proxy.** Some proxies write the caller's address with a
